@@ -27,7 +27,7 @@ jobs:
         uses: docker/login-action@v3
         with:
           registry: ${{ vars.REGISTRY_URL }}
-          username: ${{ secrets.GITLAB_USER }}
+          username: ${{ vars.GITLAB_USER }}
           password: ${{ secrets.GITLAB_TOKEN }}
 
       - name: Build mage_node image
@@ -92,7 +92,7 @@ jobs:
         uses: docker/login-action@v3
         with:
           registry: ${{ vars.REGISTRY_URL }}
-          username: ${{ secrets.GITLAB_USER }}
+          username: ${{ vars.GITLAB_USER }}
           password: ${{ secrets.GITLAB_TOKEN }}
 
       - name: Build mage_node image
